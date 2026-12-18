@@ -2,9 +2,6 @@
 
 Pilot a small boat through a storm at sea in this 3D browser game built with **Three.js** and **WebGL 2**. Watch for bioluminescent whales and drifting jellyfish beneath the waves. A flash of lightning might reveal sunken ruins far below, or a towering rogue wave may rise across your bow.
 
-> **Attribution / 출처**
-> This project is a full study & clean-room recreation inspired by and analyzed from [**heldeneye/storm-passage**](https://github.com/heldeneye/storm-passage). All credit for the original game design, ocean spectrum architecture, and shader concepts belongs to the original author.
-
 ---
 
 ## Animated Previews (400×300 · 10s)
@@ -55,3 +52,8 @@ npm run dev
 ```
 
 Use `npm test` to run the test suite. For offline play, run `npm run build` and open `dist/index.html` in your browser.
+
+---
+
+> **Attribution / 출처**
+> This project is a full study & clean-room recreation inspired by and analyzed from [**heldeneye/storm-passage**](https://github.com/heldeneye/storm-passage). All credit for the original game design, ocean spectrum architecture, and shader concepts belongs to the original author.
